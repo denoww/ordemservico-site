@@ -1,0 +1,28 @@
+# Ordem de Serviço
+
+> Sistema de ordem de serviço da Corpfy para empresas que mandam técnico ao cliente: o chamado entra, o técnico certo recebe no celular e o escritório acompanha até a conclusão. Implantação acompanhada pela equipe da Corpfy.
+
+## Painel do escritório
+- Quadro do dia: cada técnico numa linha, com o chamado de agora e os próximos; chamado sem técnico em "Precisa de você".
+- Semana: cada técnico com os dias lado a lado e o que já foi feito; chamados sem técnico e sem data no alto.
+- Abrir chamado e passar para um técnico ("Quem vai?"), vendo quem atende a área, quantos chamados cada um tem no dia e quem está ausente. Se dois gestores mexem no mesmo chamado, o segundo é avisado.
+- Marcar a data do atendimento.
+- Clientes e locais: cliente por contrato ou por demanda, campo "Como entrar" em cada local, busca por nome, telefone ou endereço.
+- Planilha colada: o painel aponta repetido, DDD que faltou e telefone errado, e pergunta antes de salvar.
+- Técnicos da equipe ou terceirizados, áreas de serviço, ausência do dia e a marca da empresa (logo, nome, WhatsApp e cor).
+
+## Aplicativo do técnico (no celular)
+- Entrar com um código, "a caminho", "cheguei", checklist, fotos antes e depois, peças e o que foi feito, concluir.
+- Continua sem internet e envia quando ela volta.
+
+## Para quem
+Empresas de câmeras e CFTV, alarme, portão, elétrica, ar-condicionado e assistência técnica.
+
+## Como começa
+Implantação acompanhada: a equipe prepara o painel com a empresa, a partir da planilha de clientes que ela já tem. Demonstração agendada pelo WhatsApp.
+
+## Contato
+- WhatsApp da Corpfy: https://wa.me/556293043053
+- Página: https://ordemdeservico.corpfy.com/
+- In English: https://ordemdeservico.corpfy.com/en/
+- En español: https://ordemdeservico.corpfy.com/es/

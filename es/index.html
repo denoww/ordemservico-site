@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="alternate" hreflang="pt-BR" href="https://ordemdeservico.corpfy.com/">
+<link rel="alternate" hreflang="en" href="https://ordemdeservico.corpfy.com/en/">
+<link rel="alternate" hreflang="es" href="https://ordemdeservico.corpfy.com/es/">
+<link rel="alternate" hreflang="x-default" href="https://ordemdeservico.corpfy.com/en/">
+<script src="../s/idioma.js"></script>
+<title>Software de órdenes de servicio para técnicos | Corpfy</title>
+<meta name="description" content="Ordem de Serviço, de Corpfy, para empresas que envían técnicos al cliente: control de solicitudes, agenda del día y app del técnico. Implementación acompañada.">
+<link rel="canonical" href="https://ordemdeservico.corpfy.com/es/">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1F2430">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CO">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:site_name" content="Ordem de Serviço">
+<meta property="og:url" content="https://ordemdeservico.corpfy.com/es/">
+<meta property="og:title" content="Ordem de Serviço: la solicitud entra, el técnico indicado la recibe, la oficina le hace seguimiento">
+<meta property="og:description" content="Ordem de Serviço, de Corpfy, para empresas que envían técnicos al cliente: control de solicitudes, agenda del día y app del técnico. Implementación acompañada.">
+<meta property="og:image" content="https://ordemdeservico.corpfy.com/s/og-es.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo de Ordem de Serviço, el título La solicitud entra, el técnico indicado la recibe, la oficina le hace seguimiento, y un técnico instalando una cámara en una fachada.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ordemdeservico.corpfy.com/s/og-es.jpg">
+<meta name="twitter:image:alt" content="Logo de Ordem de Serviço, el título La solicitud entra, el técnico indicado la recibe, la oficina le hace seguimiento, y un técnico instalando una cámara en una fachada.">
+<link rel="icon" href="../s/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../s/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../s/apple-touch-icon.png">
+<link rel="preload" href="../s/fontes/lato-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../s/fontes/lato-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../s/fontes.css">
+<link rel="stylesheet" href="../s/site.css">
+<script>(function(h){h.classList.add('js');if(!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))h.classList.add('mov')})(document.documentElement)</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://ordemdeservico.corpfy.com/#site","url":"https://ordemdeservico.corpfy.com/es/","name":"Ordem de Serviço","inLanguage":"es-CO","publisher":{"@id":"https://ordemdeservico.corpfy.com/#org"}},{"@type":"Organization","@id":"https://ordemdeservico.corpfy.com/#org","name":"Ordem de Serviço","url":"https://ordemdeservico.corpfy.com/","logo":"https://ordemdeservico.corpfy.com/s/logo-512.png","parentOrganization":{"@type":"Organization","name":"Corpfy","url":"https://www.corpfy.com"},"contactPoint":{"@type":"ContactPoint","contactType":"sales","telephone":"+55-62-9304-3053","availableLanguage":["Portuguese","English","Spanish"]}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Cómo se empieza?","acceptedAnswer":{"@type":"Answer","text":"Con la implementación acompañada. Nuestro equipo prepara el tablero con usted, a partir de la hoja de cálculo de clientes que ya tiene, registra a los técnicos y las áreas y lo acompaña en el inicio de la operación."}},{"@type":"Question","name":"¿Tengo que digitar mis clientes otra vez?","acceptedAnswer":{"@type":"Answer","text":"No. Usted pega la hoja de cálculo que ya tiene. El tablero señala lo que parece repetido o errado y pregunta antes de guardar."}},{"@type":"Question","name":"¿El técnico usa una aplicación?","acceptedAnswer":{"@type":"Answer","text":"Sí, en el celular. Desde la app del técnico, entra con un código, avisa que va en camino, marca que llegó, sigue la lista de chequeo, toma fotos del antes y el después, registra los repuestos y lo que se hizo y finaliza el servicio. La app sigue funcionando sin internet y envía todo cuando vuelve la conexión."}},{"@type":"Question","name":"¿Cómo agendo una demostración?","acceptedAnswer":{"@type":"Answer","text":"Por WhatsApp. El botón abre una conversación con el equipo de Corpfy, con el mensaje ya escrito. La página no le pide registrarse."}}]}]}</script>
+<script src="../s/anim.js" defer></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
+<symbol id="i-zap" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2s.2-1.1.1-1.2-.2-.2-.4-.3z"/></symbol>
+<symbol id="i-msg" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 10h22a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H18l-7 6v-6H8a4 4 0 0 1-4-4V14a4 4 0 0 1 4-4z"/><path d="M38 18h2a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-3v6l-7-6h-6a4 4 0 0 1-3.4-2"/></g></symbol>
+<symbol id="i-pin" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 43s13-12.4 13-23a13 13 0 0 0-26 0c0 10.6 13 23 13 23z"/><path d="M20 17l8 8M28 17l-8 8"/></g></symbol>
+<symbol id="i-fone" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6l6 9-4 4a22 22 0 0 0 13 13l4-4 9 6-3 6c-16 2-33-15-31-31z"/><path d="M30 6a12 12 0 0 1 12 12M30 13a5 5 0 0 1 5 5"/></g></symbol>
+<symbol id="i-entrar" viewBox="0 0 44 44"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="11" y="4" width="22" height="36" rx="4"/><circle cx="22" cy="17" r="4"/><path d="M15 29a7 7 0 0 1 14 0"/></g></symbol>
+<symbol id="i-caminho" viewBox="0 0 44 44"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="34" r="4"/><path d="M14 34h12a6 6 0 0 0 0-12H18a6 6 0 0 1 0-12h12"/><path d="M34 6l4 4-4 4"/></g></symbol>
+<symbol id="i-cheguei" viewBox="0 0 44 44"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 40s11-10.5 11-19.5a11 11 0 0 0-22 0C11 29.5 22 40 22 40z"/><path d="M17 20l4 4 7-8"/></g></symbol>
+<symbol id="i-foto" viewBox="0 0 44 44"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 14h7l3-5h12l3 5h7a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V16a2 2 0 0 1 2-2z"/><circle cx="22" cy="24" r="7"/></g></symbol>
+<symbol id="i-offline" viewBox="0 0 44 44"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16a24 24 0 0 1 32 0M11 22a16 16 0 0 1 22 0M16 28a8 8 0 0 1 12 0"/><circle cx="22" cy="34" r="1.6" fill="currentColor"/><path d="M6 6l32 32"/></g></symbol>
+<symbol id="i-ok" viewBox="0 0 44 44"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="22" cy="22" r="17"/><path d="M14 22.5l5.5 5.5L31 16.5"/></g></symbol>
+<symbol id="i-check" viewBox="0 0 44 44"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="6" width="28" height="34" rx="4"/><path d="M16 4h12v6H16z"/><path d="M14 20l3 3 5-6M14 31l3 3 5-6M26 21h5M26 32h5"/></g></symbol>
+<symbol id="i-peca" viewBox="0 0 44 44"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="22" cy="22" r="6"/><path d="M22 4v6M22 34v6M4 22h6M34 22h6M9.3 9.3l4.2 4.2M30.5 30.5l4.2 4.2M9.3 34.7l4.2-4.2M30.5 13.5l4.2-4.2"/></g></symbol>
+<symbol id="i-camera" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h24v6a12 12 0 0 1-24 0z"/><circle cx="16" cy="13" r="4"/><path d="M10 28h12"/></g></symbol>
+<symbol id="i-alarme" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4l11 4v7c0 7-5 11-11 13C10 26 5 22 5 15V8z"/><path d="M16 12v6M16 22v.5"/></g></symbol>
+<symbol id="i-portao" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 28V8M29 28V8M3 10h26M8 10v18M13 10v18M18 10v18M23 10v18"/></g></symbol>
+<symbol id="i-raio" viewBox="0 0 32 32"><path d="M18 3L7 18h8l-2 11 12-16h-8z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></symbol>
+<symbol id="i-ar" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="26" height="12" rx="3"/><path d="M7 14h18M10 22v4M16 22v6M22 22v4"/></g></symbol>
+<symbol id="i-chave" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 4a8 8 0 0 0-7.6 10.4L4 22.8V28h5.2l8.4-8.4A8 8 0 1 0 20 4z"/><circle cx="21" cy="11" r="2"/></g></symbol>
+</svg>
+<a class="pular" href="#conteudo">Saltar al contenido</a>
+
+<header class="barra">
+  <div class="w">
+    <a class="logo" href="#topo"><img src="../s/img/2b-horizontal.svg" alt="Ordem de Serviço, inicio" width="210" height="41"></a>
+    <nav aria-label="Principal">
+      <a class="lk" href="#quadro">El tablero</a>
+      <a class="lk" href="#aplicativo">App del técnico</a>
+      <a class="lk" href="#duvidas">Preguntas</a>
+      <nav class="idiomas" aria-label="Idioma"><a href="../" data-idioma="pt" hreflang="pt-BR" lang="pt-BR">PT</a><span aria-hidden="true">·</span><a href="../en/" data-idioma="en" hreflang="en" lang="en">EN</a><span aria-hidden="true">·</span><a href="../es/" data-idioma="es" hreflang="es" aria-current="true">ES</a></nav>
+      <a class="bt" href="https://wa.me/556293043053?text=Hola.%20Quiero%20agendar%20una%20demostraci%C3%B3n%20de%20Ordem%20de%20Servi%C3%A7o.%20Vengo%20del%20men%C3%BA%20de%20la%20p%C3%A1gina."><svg aria-hidden="true"><use href="#i-zap"/></svg><span class="lg">Agendar demostración</span><span class="ct">Demostración</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="topo" id="topo">
+  <figure class="foto-fundo" data-foto="topo"><picture><source type="image/webp" srcset="../s/img/fotos/topo-800.webp 800w, ../s/img/fotos/topo-1200.webp 1200w" sizes="100vw"><img src="../s/img/fotos/topo-1200.jpg" width="1200" height="686" alt="Técnico con uniforme gris oscuro, en lo alto de una escalera, instala una cámara en la fachada de una casa." fetchpriority="high"></picture></figure>
+  <div class="w">
+    <div class="topo-txt">
+      <p class="selo"><i aria-hidden="true"></i>Implementación acompañada</p>
+      <h1><span>La solicitud entra.</span> <span>El técnico indicado la recibe.</span> <span>La oficina <em>le hace seguimiento.</em></span></h1>
+      <p class="apoio">Para empresas de cámaras, alarmas, portones, electricidad y aire acondicionado que reciben las solicitudes por WhatsApp y lo controlan todo en una hoja de cálculo. Con <strong>Ordem de Serviço</strong>, el software de órdenes de servicio de Corpfy, la solicitud, el técnico y el avance quedan en un solo tablero.</p>
+      <div class="acoes">
+        <a class="bt" href="https://wa.me/556293043053?text=Hola.%20Quiero%20agendar%20una%20demostraci%C3%B3n%20de%20Ordem%20de%20Servi%C3%A7o.%20Vengo%20del%20inicio%20de%20la%20p%C3%A1gina."><svg aria-hidden="true"><use href="#i-zap"/></svg>Agendar una demostración</a>
+        <a class="lk-seta" href="#quadro">Ver la agenda del día</a>
+      </div>
+      <p class="depois">Abre una conversación con el equipo de Corpfy en WhatsApp, con el mensaje ya escrito.</p>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="quadro">
+  <div class="w">
+    <div class="cab rv">
+      <span class="rot">El tablero de la oficina</span>
+      <h2>Quién está dónde, en una sola pantalla.</h2>
+      <p>La agenda del día: cada técnico en una fila, con lo que está haciendo ahora y lo que sigue. Las solicitudes sin técnico quedan en una lista que requiere su atención.</p>
+    </div>
+    <div class="tela tela-larga rv">
+      <div class="janela"><picture><source media="(max-width:600px)" type="image/webp" srcset="../s/img/telas/quadro-cel.webp 453w, ../s/img/telas/quadro-cel2.webp 906w" sizes="100vw" width="453" height="332"><source media="(max-width:600px)" srcset="../s/img/telas/quadro-cel.jpg" width="453" height="332"><source type="image/webp" srcset="../s/img/telas/quadro-800.webp 800w, ../s/img/telas/quadro-1366.webp 1366w, ../s/img/telas/quadro-2200.webp 2200w" sizes="(max-width:980px) 92vw, 1152px"><img src="../s/img/telas/quadro-800.jpg" width="800" height="293" loading="lazy" alt="Agenda del día de Brisa Climatização: cada técnico en una fila, con la solicitud actual (en el sitio, en camino, empieza más tarde o ausente hoy) y las siguientes; al lado, la lista que requiere su atención, con una solicitud urgente sin técnico."></picture></div>
+    </div>
+    <div class="semana rv">
+      <div class="semana-txt">
+        <h3>Y toda la semana del equipo.</h3>
+        <p>En la vista de la semana, cada técnico tiene los días uno al lado del otro y lo que ya se hizo. Las solicitudes sin técnico y las que no tienen fecha quedan arriba.</p>
+      </div>
+      <div class="janela"><picture><source media="(max-width:600px)" type="image/webp" srcset="../s/img/telas/semana-cel.webp 390w, ../s/img/telas/semana-cel2.webp 780w" sizes="100vw" width="390" height="665"><source media="(max-width:600px)" srcset="../s/img/telas/semana-cel.jpg" width="390" height="665"><source type="image/webp" srcset="../s/img/telas/semana-800.webp 800w, ../s/img/telas/semana-1366.webp 1366w, ../s/img/telas/semana-2200.webp 2200w" sizes="(max-width:980px) 92vw, 1152px"><img src="../s/img/telas/semana-800.jpg" width="800" height="305" loading="lazy" alt="Semana de Brisa Climatização, del 21 al 27 de diciembre: cada técnico en una fila, los días uno al lado del otro con las solicitudes hechas, el festivo y el día de hoy; arriba, las solicitudes sin técnico y sin fecha."></picture></div>
+    </div>
+    <ul class="gavetas rv">
+      <li><div class="cel"><picture><source type="image/webp" srcset="../s/img/telas/quem-vai-cel.webp 390w, ../s/img/telas/quem-vai-cel2.webp 780w" sizes="(max-width:860px) 100vw, 300px"><img src="../s/img/telas/quem-vai-cel.jpg" width="390" height="670" loading="lazy" alt="Ventana para elegir quién atiende la solicitud urgente del Hotel Serra Azul: técnicos que atienden cuartos fríos, las solicitudes de cada uno en el día y quién está ausente hoy."></picture></div><h3>¿Quién va?</h3><p>Al asignar la solicitud, aparecen los técnicos de esa área, cuántas solicitudes tiene ya cada uno en el día y quién está ausente.<span class="so-cel-i"> Si otro coordinador ya asignó la solicitud, el tablero le avisa antes de que usted elija de nuevo.</span></p></li>
+      <li class="li-opc"><div class="cel cel-opc"><picture><source type="image/webp" srcset="../s/img/telas/aviso-gestores-cel.webp 390w, ../s/img/telas/aviso-gestores-cel2.webp 780w" sizes="(max-width:860px) 100vw, 300px"><img src="../s/img/telas/aviso-gestores-cel.jpg" width="390" height="765" loading="lazy" alt="Aviso amarillo en la ventana de asignación: esta solicitud ya fue asignada a Bruno Alves. Revise antes de elegir de nuevo."></picture></div><h3>Dos coordinadores, una solicitud</h3><p>Si otro coordinador ya asignó la solicitud, el tablero le avisa antes de que usted elija de nuevo.</p></li>
+      <li><div class="cel"><picture><source type="image/webp" srcset="../s/img/telas/marcar-data-cel.webp 390w, ../s/img/telas/marcar-data-cel2.webp 780w" sizes="(max-width:860px) 100vw, 300px"><img src="../s/img/telas/marcar-data-cel.jpg" width="390" height="415" loading="lazy" alt="Ventana para programar la fecha de la solicitud de Farmácia Central: los próximos días con las solicitudes del técnico Fábio Lima, la hora y el técnico."></picture></div><h3>Programar la fecha</h3><p>Elija el día viendo cuántas solicitudes tiene ya el técnico en cada uno.</p></li>
+    </ul>
+    <div class="acoes rv">
+      <a class="bt" href="https://wa.me/556293043053?text=Hola.%20Quiero%20agendar%20una%20demostraci%C3%B3n%20de%20Ordem%20de%20Servi%C3%A7o.%20Vengo%20de%20la%20agenda%20del%20d%C3%ADa%20en%20la%20p%C3%A1gina."><svg aria-hidden="true"><use href="#i-zap"/></svg>Agendar una demostración</a>
+    </div>
+    <p class="depois">En la demostración, le mostramos el tablero con la rutina de su empresa.</p>
+  </div>
+</section>
+
+<section id="dor">
+  <div class="w dor-grade">
+    <div>
+      <div class="cab rv">
+        <h2>Solicitudes por WhatsApp, control en una hoja de cálculo.</h2>
+        <p>En muchas empresas de servicio técnico el día empieza así. Funciona, hasta el día en que deja de funcionar.</p>
+      </div>
+      <ul class="dor-lista rv">
+        <li><svg aria-hidden="true"><use href="#i-msg"/></svg><div><strong>El pedido llega por varias conversaciones.</strong><span>Y se pierde entre los mensajes del día.</span></div></li>
+        <li><svg aria-hidden="true"><use href="#i-pin"/></svg><div><strong>Nadie sabe quién está dónde.</strong><span>¿Qué técnico está con qué cliente en este momento?</span></div></li>
+        <li><svg aria-hidden="true"><use href="#i-fone"/></svg><div><strong>La oficina llama para saber.</strong><span>¿Ya llegó? ¿Ya terminó? Cada respuesta es una llamada.</span></div></li>
+      </ul>
+      <p class="virada rv">Ordem de Serviço reúne todo en un solo lugar: <span>la solicitud, el técnico y el avance.</span></p>
+    </div>
+    <figure class="foto rv" data-foto="escritorio"><picture><source type="image/webp" srcset="../s/img/fotos/escritorio-800.webp 800w, ../s/img/fotos/escritorio-1200.webp 1200w" sizes="(max-width:900px) 100vw, 560px"><img src="../s/img/fotos/escritorio-1200.jpg" width="1200" height="821" loading="lazy" alt="Asesora con diadema sigue las solicitudes en el computador de la oficina."></picture></figure>
+  </div>
+</section>
+
+<section class="alt" id="painel">
+  <div class="w">
+    <div class="cab rv">
+      <span class="rot">El registro</span>
+      <h2>El control de solicitudes empieza en el registro.</h2>
+      <p>Clientes, hoja de cálculo y equipo: lo que la oficina registra una sola vez para la agenda del día.</p>
+    </div>
+
+    <div class="bloco">
+      <div class="bloco-txt rv">
+        <span class="num">1</span>
+        <h3>Sus clientes y cada una de sus sedes.</h3>
+        <p>Un cliente puede tener varias direcciones. Cada sede guarda la dirección y un campo con las indicaciones para entrar, que el técnico lee antes de llegar.</p>
+        <ul>
+          <li>Clientes con contrato o por demanda</li>
+          <li>Búsqueda por nombre, teléfono o dirección en la lista de clientes</li>
+        </ul>
+      </div>
+      <div class="tela com-sobre rv">
+        <div class="janela"><picture><source media="(max-width:600px)" type="image/webp" srcset="../s/img/telas/clientes-cel.webp" width="390" height="505"><source media="(max-width:600px)" srcset="../s/img/telas/clientes-cel.jpg" width="390" height="505"><source type="image/webp" srcset="../s/img/telas/clientes-800.webp 800w, ../s/img/telas/clientes-1366.webp 1106w" sizes="(max-width:980px) 92vw, 680px"><img src="../s/img/telas/clientes-800.jpg" width="800" height="329" loading="lazy" alt="Pantalla de clientes del tablero: lista con Clínica Vida, Galpão Norte, Mercado Sol, Oficina Rápida y Padaria Trigo Bom, con tipo, sedes y solicitudes abiertas."></picture></div>
+        <div class="janela sobre"><picture><source type="image/webp" srcset="../s/img/telas/cliente-800.webp 800w, ../s/img/telas/cliente-1366.webp 1106w" sizes="(max-width:600px) 80vw, 420px"><img src="../s/img/telas/cliente-800.jpg" width="800" height="242" loading="lazy" alt="Ficha de Padaria Trigo Bom con dos sedes, Rua A y Rua B, el campo de indicaciones para entrar y el historial de la sede."></picture></div>
+      </div>
+    </div>
+
+    <div class="bloco inv">
+      <div class="bloco-txt rv">
+        <span class="num">2</span>
+        <h3>Pegue la hoja de cálculo que ya tiene.</h3>
+        <p>Nada de digitar todo otra vez. El tablero lee las filas, muestra lo que entendió y pregunta lo que quedó en duda.</p>
+        <ul>
+          <li>Señala clientes repetidos</li>
+          <li>Agrega el indicativo que faltaba</li>
+          <li>Avisa si un teléfono parece errado</li>
+          <li>No se guarda nada antes de que usted lo revise</li>
+        </ul>
+      </div>
+      <div class="tela rv">
+        <div class="janela"><picture><source media="(max-width:600px)" type="image/webp" srcset="../s/img/telas/planilha-conferir-cel.webp" width="404" height="290"><source media="(max-width:600px)" srcset="../s/img/telas/planilha-conferir-cel.jpg" width="404" height="290"><source type="image/webp" srcset="../s/img/telas/planilha-conferir-800.webp 800w, ../s/img/telas/planilha-conferir-1366.webp 1106w" sizes="(max-width:980px) 92vw, 680px"><img src="../s/img/telas/planilha-conferir-800.jpg" width="800" height="450" loading="lazy" alt="Paso de revisión de la pantalla para pegar la hoja de cálculo: seis filas, dos marcadas como repetidas, una con un teléfono errado y la pregunta sobre el teléfono de Mercado Sol."></picture></div>
+      </div>
+    </div>
+
+    <div class="bloco">
+      <div class="bloco-txt rv">
+        <span class="num">3</span>
+        <h3>Técnicos, áreas y la imagen de su empresa.</h3>
+        <p>Registre a los técnicos, de planta o contratistas, y las áreas que atiende cada uno. Marque quién está ausente hoy.</p>
+        <ul>
+          <li>Áreas como CCTV o electricidad, con quién atiende cada una</li>
+          <li>Logo, nombre, WhatsApp y color de su empresa en el tablero</li>
+        </ul>
+      </div>
+      <div class="tela com-sobre rv">
+        <div class="janela"><picture><source media="(max-width:600px)" type="image/webp" srcset="../s/img/telas/tecnicos-cel.webp" width="390" height="420"><source media="(max-width:600px)" srcset="../s/img/telas/tecnicos-cel.jpg" width="390" height="420"><source type="image/webp" srcset="../s/img/telas/tecnicos-800.webp 800w, ../s/img/telas/tecnicos-1366.webp 1106w" sizes="(max-width:980px) 92vw, 680px"><img src="../s/img/telas/tecnicos-800.jpg" width="800" height="235" loading="lazy" alt="Pestaña de técnicos en la configuración: Ana Luz, de CCTV, de planta y ausente hoy; Léo Santana, de electricidad, contratista."></picture></div>
+        <div class="janela sobre"><picture><source type="image/webp" srcset="../s/img/telas/areas-800.webp 800w, ../s/img/telas/areas-1366.webp 1106w" sizes="(max-width:600px) 80vw, 420px"><img src="../s/img/telas/areas-800.jpg" width="800" height="286" loading="lazy" alt="Pestaña de áreas: CCTV con Ana, Electricidad con Léo y el formulario para una nueva área."></picture></div>
+      </div>
+    </div>
+
+    <div class="acoes rv">
+      <a class="bt" href="https://wa.me/556293043053?text=Hola.%20Quiero%20hablar%20con%20el%20equipo%20de%20Ordem%20de%20Servi%C3%A7o.%20Vengo%20de%20las%20pantallas%20de%20registro%20en%20la%20p%C3%A1gina."><svg aria-hidden="true"><use href="#i-zap"/></svg>Hablar con el equipo</a>
+    </div>
+  </div>
+</section>
+
+<section class="escuro" id="aplicativo">
+  <div class="w obra-grade">
+    <div>
+      <div class="cab rv">
+        <span class="rot">App del técnico</span>
+        <h2>La app del técnico en campo.</h2>
+        <p>Esto es lo que hace el técnico desde el celular:</p>
+      </div>
+      <ul class="passos rv">
+        <li><svg aria-hidden="true"><use href="#i-entrar"/></svg><strong>Entrar</strong><span>con un código y ver sus solicitudes</span></li>
+        <li><svg aria-hidden="true"><use href="#i-caminho"/></svg><strong>En camino</strong><span>aparece en la agenda de la oficina</span></li>
+        <li><svg aria-hidden="true"><use href="#i-cheguei"/></svg><strong>Llegué</strong><span>marca la llegada donde el cliente</span></li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg><strong>Lista de chequeo</strong><span>y lo que se hizo, punto por punto</span></li>
+        <li><svg aria-hidden="true"><use href="#i-foto"/></svg><strong>Fotos</strong><span>del antes y el después del servicio</span></li>
+        <li><svg aria-hidden="true"><use href="#i-peca"/></svg><strong>Repuestos</strong><span>los que se usaron</span></li>
+                <li><svg aria-hidden="true"><use href="#i-offline"/></svg><strong>Sin internet</strong><span>sigue funcionando sin internet y envía cuando vuelve la conexión</span></li>
+        <li><svg aria-hidden="true"><use href="#i-ok"/></svg><strong>Finalizar</strong><span>y cerrar la solicitud</span></li>
+      </ul>
+      <div class="acoes rv">
+        <a class="bt bt-claro" href="https://wa.me/556293043053?text=Hola.%20Quiero%20hablar%20con%20el%20equipo%20de%20Ordem%20de%20Servi%C3%A7o.%20Vengo%20de%20la%20secci%C3%B3n%20de%20la%20app%20del%20t%C3%A9cnico%20en%20la%20p%C3%A1gina."><svg aria-hidden="true"><use href="#i-zap"/></svg>Hablar con el equipo</a>
+      </div>
+    </div>
+    <figure class="foto rv" data-foto="app"><picture><source type="image/webp" srcset="../s/img/fotos/app-800.webp 800w, ../s/img/fotos/app-1200.webp 1200w" sizes="(max-width:980px) 100vw, 460px"><img src="../s/img/fotos/app-1200.jpg" width="1200" height="686" loading="lazy" alt="Técnica con uniforme gris oscuro revisa el celular junto a la camioneta de servicio."></picture></figure>
+  </div>
+</section>
+
+<section class="alt" id="para-quem">
+  <div class="w quem-grade">
+    <figure class="foto rv" data-foto="quem"><picture><source type="image/webp" srcset="../s/img/fotos/quem-800.webp 800w, ../s/img/fotos/quem-1200.webp 1200w" sizes="(max-width:980px) 100vw, 520px"><img src="../s/img/fotos/quem-1200.jpg" width="1200" height="1754" loading="lazy" alt="Electricista con camisa rojo oscuro y gafas trabaja en un tablero eléctrico abierto."></picture></figure>
+    <div>
+      <div class="cab rv">
+        <h2>Software de órdenes de servicio para empresas que envían técnicos al cliente.</h2>
+        <p>Si su equipo pasa el día en la calle y la oficina necesita saber qué pasa en cada visita, Ordem de Serviço es para usted.</p>
+      </div>
+      <ul class="ramos rv">
+        <li><svg aria-hidden="true"><use href="#i-camera"/></svg>Cámaras y CCTV</li>
+        <li><svg aria-hidden="true"><use href="#i-alarme"/></svg>Alarmas</li>
+        <li><svg aria-hidden="true"><use href="#i-portao"/></svg>Portones</li>
+        <li><svg aria-hidden="true"><use href="#i-raio"/></svg>Electricidad</li>
+        <li><svg aria-hidden="true"><use href="#i-ar"/></svg>Aire acondicionado</li>
+        <li><svg aria-hidden="true"><use href="#i-chave"/></svg>Servicio técnico</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="duvidas">
+  <div class="w">
+    <div class="cab rv"><h2>Preguntas.</h2></div>
+    <dl class="faq rv">
+      <div><dt>¿Cómo se empieza?</dt><dd>Con la implementación acompañada. Nuestro equipo prepara el tablero con usted, a partir de la hoja de cálculo de clientes que ya tiene, registra a los técnicos y las áreas y lo acompaña en el inicio de la operación.</dd></div>
+      <div><dt>¿Tengo que digitar mis clientes otra vez?</dt><dd>No. Usted pega la hoja de cálculo que ya tiene. El tablero señala lo que parece repetido o errado y pregunta antes de guardar.</dd></div>
+      <div><dt>¿El técnico usa una aplicación?</dt><dd>Sí, en el celular. Desde la app del técnico, entra con un código, avisa que va en camino, marca que llegó, sigue la lista de chequeo, toma fotos del antes y el después, registra los repuestos y lo que se hizo y finaliza el servicio. La app sigue funcionando sin internet y envía todo cuando vuelve la conexión.</dd></div>
+      <div><dt>¿Cómo agendo una demostración?</dt><dd>Por WhatsApp. El botón abre una conversación con el equipo de Corpfy, con el mensaje ya escrito. La página no le pide registrarse.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="escuro" id="fim">
+  <div class="w">
+    <img class="simbolo" src="../s/img/2b-simbolo-negativo.svg" alt="" width="64" height="64">
+    <div class="cab rv">
+      <h2>Agende una demostración de Ordem de Serviço.</h2>
+      <p>Cuéntenos qué hace su empresa y cómo le llegan hoy las solicitudes. La conversación es con Corpfy.</p>
+    </div>
+    <div class="acoes">
+      <a class="bt" href="https://wa.me/556293043053?text=Hola.%20Quiero%20agendar%20una%20demostraci%C3%B3n%20de%20Ordem%20de%20Servi%C3%A7o.%20Vengo%20del%20final%20de%20la%20p%C3%A1gina."><svg aria-hidden="true"><use href="#i-zap"/></svg>Agendar una demostración</a>
+    </div>
+    <p class="depois">Abre WhatsApp con el mensaje ya escrito. Implementación acompañada por nuestro equipo.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="w">
+    <img src="../s/img/2b-negativo.svg" alt="Ordem de Serviço" width="190" height="37" loading="lazy">
+    <p>Ordem de Serviço es un producto de Corpfy.</p>
+    <nav aria-label="Pie de página"><a href="privacidad.html">Privacidad</a><a href="https://www.corpfy.com">corpfy.com</a></nav>
+    <nav class="idiomas" aria-label="Idioma"><a href="../" data-idioma="pt" hreflang="pt-BR" lang="pt-BR">PT</a><span aria-hidden="true">·</span><a href="../en/" data-idioma="en" hreflang="en" lang="en">EN</a><span aria-hidden="true">·</span><a href="../es/" data-idioma="es" hreflang="es" aria-current="true">ES</a></nav>
+  </div>
+</footer>
+
+<a class="bt zap-fixo" id="zap-fixo" href="https://wa.me/556293043053?text=Hola.%20Quiero%20hablar%20con%20el%20equipo%20de%20Ordem%20de%20Servi%C3%A7o."><svg aria-hidden="true"><use href="#i-zap"/></svg>Hablar con el equipo</a>
+</body>
+</html>
