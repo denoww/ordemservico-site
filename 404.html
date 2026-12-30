@@ -25,5 +25,24 @@ a:focus-visible{outline:3px solid #fff;outline-offset:3px}
   <p>O endereço pode ter mudado. Volte para o início.</p>
   <a href="/">Ir para o início</a>
 </main>
+<script>
+/* A mesma regra de s/idioma.js, sem redirecionar: ?lang > escolha feita com o aparelho neste idioma > idioma do aparelho > en. */
+(function () {
+  var T = {
+    en: ['en-US', 'Page not found · Ordem de Serviço', 'This page doesn’t exist.', 'The address may have changed. Go back to the start.', 'Go to the start', '/en/'],
+    es: ['es', 'Página no encontrada · Ordem de Serviço', 'Esta página no existe.', 'La dirección puede haber cambiado. Vuelva al inicio.', 'Ir al inicio', '/es/']
+  }, D = document, dev = '', quero = '';
+  function b(l) { l = String(l || '').slice(0, 2).toLowerCase(); return l === 'pt' || T[l] ? l : ''; }
+  var ls = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language];
+  for (var i = 0; i < ls.length && !dev; i++) dev = b(ls[i]);
+  var q = /[?&]lang=([a-z]{2})/i.exec(location.search);
+  try { var p = String(localStorage.getItem('os_idioma') || '').split('|'); if (p.length === 2 && p[1] === dev) quero = b(p[0]); } catch (e) {}
+  var t = T[q && b(q[1]) || quero || dev || 'en'];
+  if (!t) return;
+  D.documentElement.lang = t[0]; D.title = t[1];
+  D.querySelector('h1').textContent = t[2]; D.querySelector('main p').textContent = t[3];
+  var a = D.querySelector('main a'); a.textContent = t[4]; a.href = t[5];
+})();
+</script>
 </body>
 </html>
