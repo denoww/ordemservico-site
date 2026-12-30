@@ -15,6 +15,12 @@
 - Entrar com um código, "a caminho", "cheguei", checklist, fotos antes e depois, peças e o que foi feito, concluir.
 - Continua sem internet e envia quando ela volta.
 
+## Relatório para o cliente
+- O cliente assina na tela do celular do técnico, vendo o que foi feito.
+- O relatório fica pronto quando o serviço termina, com fotos de antes e depois, checklist, peças e assinatura.
+- O cliente abre por um link, sem cadastro e sem senha, e dá uma nota de 1 a 5.
+- O escritório manda o link pelo WhatsApp, com a mensagem já escrita.
+
 ## Para quem
 Empresas de câmeras e CFTV, alarme, portão, elétrica, ar-condicionado e assistência técnica.
 
